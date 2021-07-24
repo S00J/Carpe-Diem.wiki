@@ -1,3 +1,9 @@
+# Table of contents
+1. [My Topic Title](#Title-of-my-portfolio)
+2. [My Topic Subtitle](#sub-title)
+
+
+
 # Title of my portfolio
 ## Sub-title
 Here is a sample of my documentation
@@ -7,4 +13,6 @@ Here is a sample of my documentation
 
 ![A closet](https://github.com/S00J/Carpe-Diem/blob/main/910HIkqb2BL._SL1500_.jpg)
 
-[sjsolagratia@gmail.com](sjsolagratia@gmail.com)
+[jariwalastuti@yahoo.com](jariwalastuti@yahoo.com)
+
+    
